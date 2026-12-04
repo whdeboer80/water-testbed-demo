@@ -3,28 +3,28 @@
     "skybox": "/assets/textures/skybox-kloppenheim-05/cubemap.rgbe",
     "sun-strength": 0.5,
     "haze-density": 0.002,
-    "exposure": 1.2,
+    "exposure": 0.8,
     "bloom": { "strength": 0.75, "threshold": 1 }
   },
   "Clear Afternoon": {
     "skybox": "/assets/textures/skybox-qwantani-afternoon/cubemap.rgbe",
     "sun-strength": 0.5,
     "haze-density": 0.004,
-    "exposure": 0.6,
-    "bloom": { "strength": 0.75, "threshold": 1 }
+    "exposure": 1.2,
+    "bloom": { "strength": 0.5, "threshold": 1 }
   },
   "Golden Sunset": {
     "skybox": "/assets/textures/skybox-qwantani-sunset/cubemap.rgbe",
     "sun-strength": 0.5,
     "haze-density": 0.002,
-    "exposure": -0.5,
+    "exposure": -0.3,
     "bloom": { "strength": 0.75, "threshold": 1 }
   },
-  "Soft Overcast": {
+  "Overcast": {
     "skybox": "/assets/textures/skybox-kloofendal-overcast/cubemap.rgbe",
     "sun-strength": 0.5,
-    "haze-density": 0.007,
-    "exposure": -1.0,
+    "haze-density": 0.010,
+    "exposure": -0.5,
     "bloom": { "strength": 0.75, "threshold": 1 }
   },
   "Deep Night": {
