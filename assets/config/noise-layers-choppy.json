@@ -1,0 +1,16 @@
+[
+  {
+    "texture": "/assets/textures/choppy-wave-noise.r8",
+    "velocity": [0.227751, -0.035851],
+    "magnitude": 1,
+    "scale": 1,
+    "speed": 1
+  },
+  {
+    "texture": "/assets/textures/choppy-wave-noise-2.r8",
+    "velocity": [0.286643, 0.045671],
+    "magnitude": 0.3,
+    "scale": 1,
+    "speed": 1
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "texture": "/assets/textures/vertex-height-noise.r8",
+    "velocity": [0.227751, -0.035851],
+    "magnitude": 1,
+    "scale": 3.2,
+    "speed": 1
+  },
+  {
+    "texture": "/assets/textures/vertex-height-noise-2.r8",
+    "velocity": [0.286643, 0.045671],
+    "magnitude": 0.3,
+    "scale": 0.9,
+    "speed": 1
+  }
+]
