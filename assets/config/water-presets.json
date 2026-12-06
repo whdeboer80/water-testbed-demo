@@ -42,13 +42,13 @@
     },
     "fft": {
       "extent": 10,
-      "windSpeed": 12.1,
+      "windSpeed": 5.7,
       "windDirection": 183,
-      "windInfluence": 68,
+      "windInfluence": 76,
       "rmsHeight": 0.134,
       "shortWaveDamping": 0.0,
-      "chop": 1.62,
-      "speed": 0.77,
+      "chop": 1.39,
+      "speed": 0.94,
       "seed": 42
     }
   },
@@ -80,11 +80,11 @@
       "extent": 10,
       "windSpeed": 12.1,
       "windDirection": 183,
-      "windInfluence": 62,
+      "windInfluence": 78,
       "rmsHeight": 0.134,
       "shortWaveDamping": 0.0,
       "chop": 0.70,
-      "speed": 0.80,
+      "speed": 0.86,
       "seed": 42
     }
   },

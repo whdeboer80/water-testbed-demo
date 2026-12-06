@@ -16,7 +16,7 @@
   "Golden Sunset": {
     "skybox": "/assets/textures/skybox-qwantani-sunset/cubemap.rgbe",
     "sun-strength": 0.5,
-    "haze-density": 0.005,
+    "haze-density": 0.008,
     "exposure": -0.3,
     "bloom": { "strength": 0.75, "threshold": 1 }
   },
