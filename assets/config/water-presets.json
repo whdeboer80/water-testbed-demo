@@ -32,6 +32,26 @@
     "micro-detail": { "strength": 1.04, "scale": 0.6, "speed": 0.9 },
     "foam": { "threshold": 1.00, "spawn": 27.5, "decay": 3.95, "tile-size": 15, "crest-tile-size": 15, "crest-strength": 0.75, "crest-lead": 0.12 }
   },
+  "Choppy Shallow FFT": {
+    "water": { "depth": 3.66 },
+    "micro-detail": {
+      "file": "noise-layers-choppy.json",
+      "strength": 0.78,
+      "scale": 0.5,
+      "speed": 0.0
+    },
+    "fft": {
+      "extent": 10,
+      "windSpeed": 12.1,
+      "windDirection": 183,
+      "windInfluence": 68,
+      "rmsHeight": 0.134,
+      "shortWaveDamping": 0.0,
+      "chop": 1.62,
+      "speed": 0.77,
+      "seed": 42
+    }
+  },
   "Choppy Deep": {
     "water": {
       "absorption": [0.48, 0.14, 0.10],
@@ -45,8 +65,28 @@
       "noise-magnitude": 17.7, "noise-scale": 5.4, "noise-speed": 2.2,
       "noise-magnitude-2": 3.0, "noise-scale-2": 5.7, "noise-speed-2": 2.5
     },
-    "micro-detail": { "strength": 0.1, "scale": 2.5, "speed": 0.0 },
+    "micro-detail": { "strength": 0.58, "scale": 1.7, "speed": 1.2 },
     "foam": { "threshold": 1.00, "spawn": 27.5, "decay": 3.95, "tile-size": 15, "crest-tile-size": 15, "crest-strength": 0.75, "crest-lead": 0.12 }
+  },
+  "Choppy Deep FFT": {
+    "water": { "depth": 100 },
+    "micro-detail": {
+      "file": "noise-layers-choppy.json",
+      "strength": 0.57,
+      "scale": 0.6,
+      "speed": 0.0
+    },
+    "fft": {
+      "extent": 10,
+      "windSpeed": 12.1,
+      "windDirection": 183,
+      "windInfluence": 62,
+      "rmsHeight": 0.134,
+      "shortWaveDamping": 0.0,
+      "chop": 0.70,
+      "speed": 0.80,
+      "seed": 42
+    }
   },
   "Calm Deep": {
     "water": {
@@ -99,18 +139,6 @@
   "Choppy Noise": {
     "micro-detail": { "strength": 0.75, "scale": 1.0, "speed": 0.0 },
     "noise": { "file": "noise-layers-choppy.json" }
-  },
-  "FFT": {
-    "micro-detail": { "strength": 0.75, "scale": 1.0, "speed": 0.0 },
-    "fft": {
-      "extent": 10,
-      "windSpeed": 5,
-      "windDirection": 10,
-      "rmsHeight": 0.045,
-      "shortWaveDamping": 0.08,
-      "speed": 1,
-      "seed": 42
-    }
   },
   "Waves Shallow 2": {
     "water": { "depth": 1.45 },

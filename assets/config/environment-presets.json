@@ -9,14 +9,14 @@
   "Clear Afternoon": {
     "skybox": "/assets/textures/skybox-qwantani-afternoon/cubemap.rgbe",
     "sun-strength": 0.5,
-    "haze-density": 0.004,
+    "haze-density": 0.008,
     "exposure": 1.2,
     "bloom": { "strength": 0.5, "threshold": 1 }
   },
   "Golden Sunset": {
     "skybox": "/assets/textures/skybox-qwantani-sunset/cubemap.rgbe",
     "sun-strength": 0.5,
-    "haze-density": 0.002,
+    "haze-density": 0.005,
     "exposure": -0.3,
     "bloom": { "strength": 0.75, "threshold": 1 }
   },
