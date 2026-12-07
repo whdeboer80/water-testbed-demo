@@ -9,7 +9,7 @@
   "Clear Afternoon": {
     "skybox": "/assets/textures/skybox-qwantani-afternoon/cubemap.rgbe",
     "sun-strength": 0.5,
-    "haze-density": 0.008,
+    "haze-density": 0.006,
     "exposure": 1.2,
     "bloom": { "strength": 0.5, "threshold": 1 }
   },
