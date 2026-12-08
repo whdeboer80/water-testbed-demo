@@ -10,9 +10,9 @@
     "gerstner": {
       "file": "waves-deep.txt",
       "wave-count": 3,
-      "amplitude": 0.30,
-      "wavelength": 0.5,
-      "speed": 1.09,
+      "amplitude": 0.49,
+      "wavelength": 1.83,
+      "speed": 0.72,
       "steepness": 0.67,
       "direction-spread": 42
     },
@@ -21,7 +21,7 @@
       "noise-magnitude": 0.0,
       "noise-scale": 1.0,
       "noise-speed": 1.0,
-      "noise-magnitude-2": 1.0,
+      "noise-magnitude-2": 0.0,
       "noise-scale-2": 1.0,
       "noise-speed-2": 1.0
     },
@@ -33,34 +33,32 @@
     },
     "fft": {
       "simulation-extent": 10,
-      "tileBreakupHeightCm": 16.5,
-      "windSpeed": 19.0,
+      "windSpeed": 3.1,
       "windInfluence": 100,
-      "rmsHeight": 0.151,
+      "rmsHeight": 0.074,
       "shortWaveDamping": 0.0,
-      "chop": 1.23,
+      "chop": 2.00,
       "mipBias": -1.5,
-      "speed": 1.07,
-      "seed": 42
+      "speed": 1.05,
+      "seed": 42,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
     },
-    "foam": {
-      "threshold": 0.87,
-      "spawn": 27.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "moderate"
   },
   "Waves Shallow FFT": {
     "water": {
       "patch": "clipmap",
-      "grid-spacing-cm": 0.5,
+      "grid-spacing-cm": 1,
       "patch-extent-m": 8000,
       "depth": 1.86,
-      "beckmann-rms-slope": 0.12
+      "beckmann-rms-slope": 0.12,
+      "refraction-distance": 0.17,
+      "refraction-fade-width": 3.74,
+      "refraction-average-radius": 11.8,
+      "refraction-overall-strength": 1
     },
     "gerstner": {
       "file": "waves-deep.txt",
@@ -68,7 +66,68 @@
       "amplitude": 1.92,
       "wavelength": 1.16,
       "speed": 1.03,
-      "steepness": 1,
+      "steepness": 2,
+      "direction": 180,
+      "direction-spread": 0
+    },
+    "fft": {
+      "simulation-extent": 10,
+      "windSpeed": 4,
+      "windInfluence": 100,
+      "rmsHeight": 0.107,
+      "shortWaveDamping": 0,
+      "chop": 1.02,
+      "mipBias": -1.5,
+      "speed": 1,
+      "seed": 42,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
+    "noise": {
+      "file": "noise-layers-choppy.json",
+      "noise-magnitude": 0,
+      "noise-scale": 6.2,
+      "noise-speed": 2.8,
+      "noise-magnitude-2": 0,
+      "noise-scale-2": 4.6,
+      "noise-speed-2": 1
+    },
+    "micro-detail": {
+      "strength": 0.43,
+      "scale": 1.2,
+      "speed": 0
+    },
+    "foam": "heavy",
+    "foam-settings": {
+      "threshold": 0.88,
+      "spawn": 18.6,
+      "decay": 1,
+      "tile-size": 12,
+      "bubble-erosion": 0.2,
+      "crest-tile-size": 8,
+      "crest-strength": 0.75,
+      "crest-lead": 0.12,
+      "normal-strength": 0.75
+    }
+  },
+  "Wave Break FFT": {
+    "water": {
+      "patch": "uniform",
+      "grid-spacing-cm": 2,
+      "patch-width-m": 30,
+      "patch-depth-m": 10,
+      "depth": 1.86,
+      "beckmann-rms-slope": 0.12
+    },
+    "gerstner": {
+      "file": "waves-deep.txt",
+      "wave-count": 1,
+      "amplitude": 5.00,
+      "wavelength": 0.77,
+      "speed": 0.31,
+      "steepness": 2,
       "direction": 180,
       "direction-spread": 0
     },
@@ -76,13 +135,16 @@
       "simulation-extent": 10,
       "windSpeed": 4.0,
       "windInfluence": 100,
-      "rmsHeight": 0.107,
+      "rmsHeight": 0.105,
       "shortWaveDamping": 0.0,
       "chop": 0.99,
-      "tileBreakupHeightCm": 5.0,
       "mipBias": -1.5,
       "speed": 1.0,
-      "seed": 42
+      "seed": 42,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
     },
     "noise": {
       "file": "noise-layers-choppy.json",
@@ -98,16 +160,7 @@
       "scale": 1.2,
       "speed": 0.0
     },
-    "foam": {
-      "threshold": 1.00,
-      "spawn": 30.0,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "breaking"
   },
   "Calm Deep FFT": {
     "water": {
@@ -119,10 +172,10 @@
     },
     "noise": {
       "file": "noise-layers-choppy.json",
-      "noise-magnitude": 2.7,
+      "noise-magnitude": 0.0,
       "noise-scale": 1.0,
       "noise-speed": 1.0,
-      "noise-magnitude-2": 0.5,
+      "noise-magnitude-2": 0.0,
       "noise-scale-2": 1.0,
       "noise-speed-2": 1.0
     },
@@ -134,27 +187,24 @@
     },
     "fft": {
       "simulation-extent": 10,
-      "tileBreakupHeightCm": 2.4,
       "windSpeed": 2.0,
       "windInfluence": 66,
       "rmsHeight": 0.027,
       "shortWaveDamping": 0.0,
-      "chop": 0.67,
+      "chop": 2.00,
       "mipBias": -1.5,
       "speed": 0.83,
-      "seed": 42
+      "seed": 42,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 100
     },
-    "foam": {
-      "threshold": 0.50,
-      "spawn": 27.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
-  }, 
+    "gerstner": {
+      "wave-count": 1
+    },
+    "foam": "moderate"
+  },
   "Calm Deep FFT 2": {
     "water": {
       "patch": "clipmap",
@@ -180,35 +230,29 @@
     },
     "fft": {
       "simulation-extent": 10,
-      "tileBreakupHeightCm": 9.7,
       "windSpeed": 3.9,
       "windInfluence": 68,
-      "rmsHeight": 0.093,
+      "rmsHeight": 0.099,
       "shortWaveDamping": 0.0,
-      "chop": 0.88,
+      "chop": 2.00,
       "mipBias": -1.5,
       "speed": 1.0,
-      "seed": 42
+      "seed": 42,
+      "tileBreakupHeightCm": 28.0,
+      "tileBreakupExtentScale": 10,
+      "cellBlendWidth": 43,
+      "cellOffsetAmount": 89
     },
     "gerstner": {
       "file": "waves-deep.txt",
-      "wave-count": 4,
-      "amplitude": 0.77,
-      "wavelength": 0.69,
-      "speed": 0.04,
+      "wave-count": 2,
+      "amplitude": 1.09,
+      "wavelength": 1.35,
+      "speed": 0.32,
       "steepness": 1.47,
       "direction-spread": 10
     },
-    "foam": {
-      "threshold": 0.88,
-      "spawn": 30.0,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "moderate"
   },
   "Choppy Deep FFT": {
     "water": {
@@ -216,13 +260,17 @@
       "grid-spacing-cm": 1,
       "patch-extent-m": 8000,
       "depth": 100,
-      "beckmann-rms-slope": 0.11
+      "beckmann-rms-slope": 0.11,
+      "refraction-distance": 0.17,
+      "refraction-fade-width": 3.74,
+      "refraction-average-radius": 11.8,
+      "refraction-overall-strength": 1
     },
     "gerstner": {
       "file": "waves-deep.txt",
-      "wave-count": 9,
-      "amplitude": 0.47,
-      "wavelength": 1,
+      "wave-count": 7,
+      "amplitude": 0.41,
+      "wavelength": 1.58,
       "speed": 1,
       "steepness": 1,
       "direction": 180,
@@ -232,35 +280,48 @@
       "file": "noise-layers-choppy.json",
       "strength": 0.57,
       "scale": 0.6,
-      "speed": 0.0
+      "speed": 0
     },
     "fft": {
       "simulation-extent": 10,
-      "tileBreakupHeightCm": 22.0,
       "windSpeed": 4.2,
       "windInfluence": 85,
-      "rmsHeight": 0.137,
-      "shortWaveDamping": 0.0,
-      "chop": 1.10,
+      "rmsHeight": 0.088,
+      "shortWaveDamping": 0,
+      "chop": 1.59,
       "mipBias": -1.5,
       "speed": 0.86,
-      "seed": 42
+      "seed": 42,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 46,
+      "cellOffsetAmount": 80
     },
-    "foam": {
-      "threshold": 0.9,
-      "spawn": 27.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
+    "foam": "heavy",
+    "noise": {
+      "noise-magnitude": 0,
+      "noise-scale": 1,
+      "noise-speed": 1,
+      "noise-magnitude-2": 0,
+      "noise-scale-2": 1,
+      "noise-speed-2": 1
+    },
+    "foam-settings": {
+      "threshold": 0.88,
+      "spawn": 18.6,
+      "decay": 1,
+      "tile-size": 12,
+      "bubble-erosion": 0.2,
       "crest-tile-size": 8,
       "crest-strength": 0.75,
-      "crest-lead": 0.12
+      "crest-lead": 0.12,
+      "normal-strength": 0.75
     }
   },
   "Waves Deep FFT": {
     "water": {
       "patch": "clipmap",
-      "grid-spacing-cm": 0.5,
+      "grid-spacing-cm": 1,
       "patch-extent-m": 8000,
       "depth": 46.18,
       "beckmann-rms-slope": 0.12
@@ -271,7 +332,7 @@
       "amplitude": 4.35,
       "wavelength": 1.70,
       "speed": 0.92,
-      "steepness": 0.53,
+      "steepness": 2.00,
       "direction": 180,
       "direction-spread": 0
     },
@@ -282,10 +343,13 @@
       "rmsHeight": 0.103,
       "shortWaveDamping": 0.0,
       "chop": 0.68,
-      "tileBreakupHeightCm": 5.0,
       "mipBias": -1.5,
       "speed": 1.0,
-      "seed": 42
+      "seed": 42,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
     },
     "noise": {
       "file": "noise-layers-choppy.json",
@@ -301,18 +365,15 @@
       "scale": 1.2,
       "speed": 0.0
     },
-    "foam": {
-      "threshold": 1.00,
-      "spawn": 30.0,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "very heavy"
   },
   "Choppy Shallow": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -344,18 +405,15 @@
       "scale": 0.6,
       "speed": 0.9
     },
-    "foam": {
-      "threshold": 1.00,
-      "spawn": 27.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "heavy"
   },
   "Waves Shallow": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -387,18 +445,15 @@
       "scale": 1.2,
       "speed": 0.0
     },
-    "foam": {
-      "threshold": 1.00,
-      "spawn": 30.0,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "heavy"
   },
   "Calm Deep": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 30
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -432,18 +487,15 @@
       "scale": 2.5,
       "speed": 0.0
     },
-    "foam": {
-      "threshold": 1.00,
-      "spawn": 27.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "heavy"
   },
   "Choppy Deep": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -477,18 +529,15 @@
       "scale": 1.7,
       "speed": 1.2
     },
-    "foam": {
-      "threshold": 1.00,
-      "spawn": 27.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "heavy"
   },
   "Calm Deep 2": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 30
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -522,18 +571,15 @@
       "scale": 2.0,
       "speed": 0.0
     },
-    "foam": {
-      "threshold": 0.64,
-      "spawn": 18.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "heavy"
   },
   "Calm Shallow": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 30
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -565,18 +611,15 @@
       "scale": 0.7,
       "speed": 0.8
     },
-    "foam": {
-      "threshold": 0.64,
-      "spawn": 18.5,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "heavy"
   },
   "Rounded Noise": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -592,6 +635,12 @@
     }
   },
   "Choppy Noise": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -607,6 +656,12 @@
     }
   },
   "Waves Shallow Original": {
+    "fft": {
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
@@ -637,15 +692,6 @@
       "noise-scale-2": 0.9,
       "noise-speed-2": 1.7
     },
-    "foam": {
-      "threshold": 0.92,
-      "spawn": 30.0,
-      "decay": 3.95,
-      "tile-size": 8,
-      "normal-strength": 1.25,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12
-    }
+    "foam": "heavy"
   }
 }
