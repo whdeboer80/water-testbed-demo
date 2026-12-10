@@ -30,7 +30,7 @@
       "simulation-extent": 10,
       "windSpeed": 3.4,
       "windInfluence": 37,
-      "rmsHeight": 0.07,
+      "rmsHeight": 0.062,
       "shortWaveDamping": 0,
       "chop": 2,
       "mipBias": -1.5,
@@ -43,8 +43,8 @@
     },
     "gerstner": {
       "file": "waves-deep.txt",
-      "wave-count": 7,
-      "amplitude": 0.87,
+      "wave-count": 15,
+      "amplitude": 1.49,
       "wavelength": 1.42,
       "speed": 1.06,
       "steepness": 1.47,
@@ -63,112 +63,6 @@
       "crest-strength": 0.75,
       "crest-lead": 0.12,
       "normal-strength": 0.75
-    }
-  },
-  "Wave Break FFT": {
-    "water": {
-      "patch": "uniform",
-      "grid-spacing-cm": 2,
-      "patch-width-m": 30,
-      "patch-depth-m": 10,
-      "depth": 1.86,
-      "beckmann-rms-slope": 0.12
-    },
-    "gerstner": {
-      "file": "waves-deep.txt",
-      "wave-count": 1,
-      "amplitude": 5.00,
-      "wavelength": 0.77,
-      "speed": 0.31,
-      "steepness": 2,
-      "direction": 180,
-      "direction-spread": 0
-    },
-    "fft": {
-      "simulation-extent": 10,
-      "windSpeed": 4.0,
-      "windInfluence": 100,
-      "rmsHeight": 0.105,
-      "shortWaveDamping": 0.0,
-      "chop": 0.99,
-      "mipBias": -1.5,
-      "speed": 1.0,
-      "seed": 42,
-      "tileBreakupHeightCm": 0,
-      "tileBreakupExtentScale": 4,
-      "cellBlendWidth": 28,
-      "cellOffsetAmount": 0
-    },
-    "noise": {
-      "file": "noise-layers-choppy.json",
-      "noise-magnitude": 0.0,
-      "noise-scale": 6.2,
-      "noise-speed": 2.8,
-      "noise-magnitude-2": 0.0,
-      "noise-scale-2": 4.6,
-      "noise-speed-2": 1.0
-    },
-    "micro-detail": {
-      "strength": 0.43,
-      "scale": 1.2,
-      "speed": 0.0
-    },
-    "foam": "breaking"
-  },
-  "Waves SWE": {
-    "water": {
-      "patch": "uniform",
-      "grid-spacing-cm": 2,
-      "patch-width-m": 30,
-      "patch-depth-m": 10,
-      "depth": 3.05546779798709,
-      "beckmann-rms-slope": 0.1,
-      "refraction-distance": 0.17,
-      "refraction-fade-width": 3.74,
-      "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
-    },
-    "swe": {
-      "extent-x-m": 30,
-      "extent-z-m": 10,
-      "grid-spacing-cm": 5,
-      "rest-depth-m": 0.5,
-      "intensity": 0.7
-    },
-    "gerstner": {
-      "wave-count": 18,
-      "amplitude": 0,
-      "wavelength": 1,
-      "speed": 1,
-      "steepness": 1,
-      "direction-spread": 0,
-      "direction": 180
-    },
-    "fft": {
-      "windSpeed": 4,
-      "windInfluence": 44,
-      "shortWaveDamping": 0,
-      "chop": 1.55,
-      "mipBias": -1.5,
-      "speed": 1,
-      "tileBreakupHeightCm": 0,
-      "tileBreakupExtentScale": 4,
-      "cellBlendWidth": 28,
-      "cellOffsetAmount": 0,
-      "rmsHeight": 0.027
-    },
-    "noise": {
-      "noise-magnitude": 0,
-      "noise-scale": 1,
-      "noise-speed": 1,
-      "noise-magnitude-2": 0,
-      "noise-scale-2": 1,
-      "noise-speed-2": 1
-    },
-    "micro-detail": {
-      "strength": 0,
-      "scale": 1,
-      "speed": 0
     }
   },
   "Calm Deep FFT": {
@@ -267,7 +161,7 @@
       "simulation-extent": 10,
       "windSpeed": 3.4,
       "windInfluence": 37,
-      "rmsHeight": 0.07,
+      "rmsHeight": 0.066,
       "shortWaveDamping": 0,
       "chop": 2,
       "mipBias": -1.5,
@@ -280,8 +174,8 @@
     },
     "gerstner": {
       "file": "waves-deep.txt",
-      "wave-count": 7,
-      "amplitude": 0.87,
+      "wave-count": 15,
+      "amplitude": 1.34,
       "wavelength": 1.42,
       "speed": 1.06,
       "steepness": 1.47,
@@ -308,26 +202,26 @@
       "grid-spacing-cm": 2,
       "patch-extent-m": 8000,
       "depth": 100,
-      "beckmann-rms-slope": 0.11,
+      "beckmann-rms-slope": 0.12,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
       "refraction-overall-strength": 1
     },
     "gerstner": {
-      "file": "waves-deep.txt",
-      "wave-count": 5,
-      "amplitude": 1.69,
-      "wavelength": 1.51,
-      "speed": 1.06,
+      "file": "waves-choppy.txt",
+      "wave-count": 19,
+      "amplitude": 1.16,
+      "wavelength": 0.71,
+      "speed": 0.68,
       "steepness": 2,
       "direction": 180,
       "direction-spread": 0,
-      "strength-influence": 67
+      "strength-influence": 50
     },
     "micro-detail": {
       "file": "noise-layers-choppy.json",
-      "strength": 0.57,
+      "strength": 0.45,
       "scale": 0.6,
       "speed": 0
     },
@@ -335,7 +229,7 @@
       "simulation-extent": 10,
       "windSpeed": 27.1,
       "windInfluence": 100,
-      "rmsHeight": 0.183,
+      "rmsHeight": 0.11,
       "shortWaveDamping": 0,
       "chop": 2,
       "mipBias": -1.5,
@@ -348,7 +242,7 @@
     },
     "foam": "heavy",
     "noise": {
-      "noise-magnitude": 10,
+      "noise-magnitude": 9.7,
       "noise-scale": 3.1,
       "noise-speed": 1,
       "noise-magnitude-2": 0,
@@ -367,7 +261,7 @@
       "normal-strength": 0.75
     }
   },
-  "Waves Deep FFT": {
+  "Storm Deep FFT": {
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 2,
@@ -380,9 +274,9 @@
       "refraction-overall-strength": 1
     },
     "gerstner": {
-      "file": "waves-deep.txt",
-      "wave-count": 5,
-      "amplitude": 4.35,
+      "file": "waves-storm.txt",
+      "wave-count": 17,
+      "amplitude": 2.78,
       "wavelength": 1.7,
       "speed": 0.92,
       "steepness": 2,
@@ -394,9 +288,9 @@
       "simulation-extent": 10,
       "windSpeed": 4,
       "windInfluence": 100,
-      "rmsHeight": 0.103,
+      "rmsHeight": 0.109,
       "shortWaveDamping": 0,
-      "chop": 0.68,
+      "chop": 1.64,
       "mipBias": -1.5,
       "speed": 1.01,
       "seed": 42,
@@ -421,15 +315,121 @@
     },
     "foam": "very heavy",
     "foam-settings": {
-      "threshold": 0.03,
-      "spawn": 5.9,
+      "threshold": 0.1,
+      "spawn": 3.9,
       "decay": 0.65,
-      "tile-size": 18,
+      "tile-size": 19,
       "bubble-erosion": 0.15,
       "crest-tile-size": 20,
       "crest-strength": 0.75,
       "crest-lead": 0.12,
       "normal-strength": 0.75
+    }
+  },
+  "Wave Break FFT": {
+    "water": {
+      "patch": "uniform",
+      "grid-spacing-cm": 2,
+      "patch-width-m": 30,
+      "patch-depth-m": 10,
+      "depth": 1.86,
+      "beckmann-rms-slope": 0.12
+    },
+    "gerstner": {
+      "file": "waves-deep.txt",
+      "wave-count": 1,
+      "amplitude": 5.00,
+      "wavelength": 0.77,
+      "speed": 0.31,
+      "steepness": 2,
+      "direction": 180,
+      "direction-spread": 0
+    },
+    "fft": {
+      "simulation-extent": 10,
+      "windSpeed": 4.0,
+      "windInfluence": 100,
+      "rmsHeight": 0.105,
+      "shortWaveDamping": 0.0,
+      "chop": 0.99,
+      "mipBias": -1.5,
+      "speed": 1.0,
+      "seed": 42,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0
+    },
+    "noise": {
+      "file": "noise-layers-choppy.json",
+      "noise-magnitude": 0.0,
+      "noise-scale": 6.2,
+      "noise-speed": 2.8,
+      "noise-magnitude-2": 0.0,
+      "noise-scale-2": 4.6,
+      "noise-speed-2": 1.0
+    },
+    "micro-detail": {
+      "strength": 0.43,
+      "scale": 1.2,
+      "speed": 0.0
+    },
+    "foam": "breaking"
+  },
+  "Waves SWE": {
+    "water": {
+      "patch": "uniform",
+      "grid-spacing-cm": 2,
+      "patch-width-m": 30,
+      "patch-depth-m": 10,
+      "depth": 10,
+      "beckmann-rms-slope": 0.1,
+      "refraction-distance": 0.17,
+      "refraction-fade-width": 3.74,
+      "refraction-average-radius": 11.8,
+      "refraction-overall-strength": 1
+    },
+    "swe": {
+      "extent-x-m": 30,
+      "extent-z-m": 10,
+      "grid-spacing-cm": 5,
+      "rest-depth-m": 0.5,
+      "intensity": 0.7
+    },
+    "gerstner": {
+      "wave-count": 15,
+      "amplitude": 0,
+      "wavelength": 1,
+      "speed": 1,
+      "steepness": 1,
+      "direction-spread": 0,
+      "direction": 180
+    },
+    "fft": {
+      "windSpeed": 4,
+      "windInfluence": 44,
+      "shortWaveDamping": 0,
+      "chop": 1.55,
+      "mipBias": -1.5,
+      "speed": 1,
+      "tileBreakupHeightCm": 0,
+      "tileBreakupExtentScale": 4,
+      "cellBlendWidth": 28,
+      "cellOffsetAmount": 0,
+      "rmsHeight": 0.027
+    },
+    "noise": {
+      "noise-magnitude": 0,
+      "noise-scale": 1,
+      "noise-speed": 1,
+      "noise-magnitude-2": 0,
+      "noise-scale-2": 1,
+      "noise-speed-2": 1
+    },
+    "micro-detail": {
+      "strength": 0,
+      "scale": 1,
+      "speed": 0
     }
   },
   "Choppy Shallow": {

@@ -1,0 +1,28 @@
+# Relative Dir X/Z (0° = +X)  Amplitude  Wavelength  Speed  Steepness  Phase (rad)  Detail  Wind response
+# Synthetic storm sea with peak periods near 11.1 s and 5.3 s from the Perranporth Waverider spectrum.
+# Channel Coastal Observatory, Bimodal Seas Technical Note 02, Fig. 1 (29 Feb 2008, 13:35 UTC).
+# https://coastalmonitoring.org/ccoresources/bimodalseas/Occurrence_of_Bimodal_Seas_around_the_English_Coastline_TN02.pdf
+# Target Hs: 4.1 m, based on a separate measured storm sea reported by Bradbury et al. (2007), p. 2.
+# https://southerncoastalgroup-scopac.org.uk/wp-content/uploads/2018/11/Bradbury_Hawaii_2007.pdf
+# Swell carries 25% of the variance, within the Technical Note's reported storm range.
+# Directions and phases are synthetic. Wavelengths and phase speeds use deep-water dispersion.
+# Wind-wave wavelengths stop at 4 m, above the fine-wave band in the existing tables.
+# Swell
+   0.978148  -0.207912   0.15279   297.3359  21.5461  0.78  1.9100  0.00  0.00
+   0.992546   0.121869   0.29030   236.2106  19.2041  0.78  5.2400  0.00  0.00
+   1.000000   0.000000   0.45837   192.3690  17.3305  0.78  0.4300  0.00  0.00
+   0.994522  -0.104528   0.35906   168.8713  16.2376  0.78  3.3600  0.00  0.00
+   0.974370   0.224951   0.24446   140.9082  14.8324  0.78  2.1800  0.00  0.00
+   0.961262  -0.275637   0.13751   118.1756  13.5834  0.78  4.7700  0.00  0.00
+# Wind waves
+   0.866025   0.500000   0.14910    90.1813  11.8660  0.90  2.8200  0.21  0.35
+   0.438371   0.898794   0.29821    65.9653  10.1485  0.90  4.5100  0.25  0.40
+   0.777146   0.629320   0.54050    52.5225   9.0556  0.90  1.3900  0.28  0.45
+   0.656059   0.754710   0.68960    43.8572   8.2749  0.90  5.8700  0.32  0.50
+   0.515038   0.857167   0.58709    35.9726   7.4943  0.90  3.0700  0.35  0.55
+   0.848048   0.529919   0.43799    27.5415   6.5575  0.90  0.7800  0.39  0.60
+   0.342020   0.939693   0.30753    20.2346   5.6207  0.90  4.1600  0.43  0.65
+   0.731354   0.681998   0.20502    14.0518   4.6839  0.90  2.2300  0.46  0.70
+   0.573576   0.819152   0.13047     9.7582   3.9033  0.90  5.1700  0.50  0.75
+   0.891007   0.453990   0.07455     6.2452   3.1226  0.90  3.6100  0.53  0.80
+   0.390731   0.920505   0.03728     3.9970   2.4981  0.90  1.0600  0.57  0.85

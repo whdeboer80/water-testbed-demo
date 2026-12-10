@@ -1,0 +1,31 @@
+# Relative Dir X/Z (0° = +X)  Amplitude  Wavelength  Speed  Steepness  Phase (rad)  Detail  Wind response
+# NOAA NDBC buoy 46042 (Monterey), 28 Oct 2026, 00:50 UTC spectral sample.
+# https://www.ndbc.noaa.gov/data/realtime2/46042.data_spec
+# The corresponding 00:40 UTC wave summary reports 2.4 m Hs and VERY_STEEP.
+# Swell: 1.0 m at 16.0 s from WNW. Wind sea: 2.1 m at 6.7 s from NNW.
+# https://www.ndbc.noaa.gov/data/realtime2/46042.spec
+# Amplitudes preserve integrated variance in each group of frequency bins.
+# Wide groups use variance-weighted frequencies. Band peaks retain their measured bins.
+# Band split at 0.105 Hz. Headings use the reported 45-degree separation with modeled
+# directional spread and phases. Phase speeds use deep-water dispersion.
+# Swell
+   0.978148  -0.207912   0.12017   472.2071  27.1526  0.78  3.7199  0.00  0.00
+   1.000000   0.000000   0.13300   393.3762  24.7827  0.78  5.8361  0.00  0.00
+   0.987688   0.156434   0.11397   317.8861  22.2782  0.78  0.3374  0.00  0.00
+   0.994522  -0.104528   0.10407   239.9281  19.3546  0.78  0.3069  0.00  0.00
+   0.970296   0.241922   0.12748   189.0011  17.1782  0.78  4.4184  0.00  0.00
+   0.997564   0.069756   0.22320   156.1310  15.6131  0.78  6.1499  0.00  0.00
+# Wind waves
+   0.809017   0.587785   0.23426   129.0339  14.1937  0.90  4.5703  0.21  0.35
+   0.484810   0.874620   0.26188   108.4243  13.0109  0.90  3.0771  0.24  0.39
+   0.882948   0.469472   0.24183    92.3852  12.0101  0.90  1.6534  0.27  0.44
+   0.587785   0.809017   0.22481    79.6587  11.1522  0.90  1.9482  0.30  0.48
+   0.707107   0.707107   0.26870    69.3916  10.4087  0.90  1.9337  0.33  0.53
+   0.848048   0.529919   0.19560    60.9887   9.7582  0.90  3.7470  0.36  0.57
+   0.390731   0.920505   0.25491    50.9162   8.9160  0.90  2.7722  0.39  0.62
+   0.731354   0.681998   0.23728    41.3315   8.0331  0.90  1.5215  0.42  0.67
+   0.906308   0.422618   0.20813    32.8028   7.1565  0.90  6.0566  0.45  0.71
+   0.515038   0.857167   0.15199    24.9188   6.2375  0.90  1.5268  0.48  0.75
+   0.656059   0.754710   0.12008    19.6355   5.5369  0.90  4.7950  0.51  0.80
+   0.309017   0.951057   0.08485    14.8730   4.8189  0.90  4.2106  0.54  0.84
+   0.798636   0.601815   0.03795     9.5187   3.8551  0.90  1.3014  0.57  0.89
