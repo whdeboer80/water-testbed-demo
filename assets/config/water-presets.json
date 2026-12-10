@@ -388,7 +388,7 @@
       "steepness": 2,
       "direction": 180,
       "direction-spread": 0,
-      "strength-influence": 67
+      "strength-influence": 50
     },
     "fft": {
       "simulation-extent": 10,
