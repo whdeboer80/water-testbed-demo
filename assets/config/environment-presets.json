@@ -3,14 +3,14 @@
     "skybox": "/assets/textures/skybox-kloppenheim-05/cubemap.rgbe",
     "sun-strength": 0.5,
     "haze-density": 0.002,
-    "exposure": 0.8,
+    "exposure": 1.4,
     "bloom": { "strength": 0.75, "threshold": 1 }
   },
   "Clear Afternoon": {
     "skybox": "/assets/textures/skybox-qwantani-afternoon/cubemap.rgbe",
     "sun-strength": 0.5,
     "haze-density": 0.001,
-    "exposure": 1.2,
+    "exposure": 2.1,
     "bloom": { "strength": 0.5, "threshold": 1 }
   },
   "Golden Sunset": {

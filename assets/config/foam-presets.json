@@ -2,7 +2,7 @@
   "shared": {
     "patch-size": [200, 200],
     "mask-resolution": 1024,
-    "update-interval": 3
+    "update-rate-hz": 20
   },
   "presets": {
     "heavy": {
@@ -11,7 +11,7 @@
       "crest-texture": "/assets/textures/foam-crest.png",
       "color": [0.86, 0.92, 0.93],
       "bubble-erosion": 0.2,
-      "threshold": 0.88,
+      "threshold": 0.12,
       "spawn": 18.6,
       "decay": 1.0,
       "tile-size": 12,
@@ -26,7 +26,7 @@
       "crest-texture": "/assets/textures/foam-crest.png",
       "color": [0.86, 0.92, 0.93],
       "bubble-erosion": 0.15,
-      "threshold": 1.0,
+      "threshold": 0,
       "spawn": 18.6,
       "decay": 0.65,
       "tile-size": 18,
@@ -41,7 +41,7 @@
       "crest-texture": "/assets/textures/foam-crest.png",
       "color": [0.86, 0.92, 0.93],
       "bubble-erosion": 0.2,
-      "threshold": 0.90,
+      "threshold": 0.17,
       "spawn": 20.0,
       "decay": 2.5,
       "tile-size": 8,
@@ -56,7 +56,7 @@
       "crest-texture": "/assets/textures/foam-crest.png",
       "color": [0.86, 0.92, 0.93],
       "bubble-erosion": 0.2,
-      "threshold": 0.88,
+      "threshold": 0.12,
       "spawn": 18.6,
       "decay": 1.0,
       "tile-size": 12,

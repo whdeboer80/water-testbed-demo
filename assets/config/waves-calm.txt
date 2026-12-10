@@ -1,4 +1,4 @@
-# Relative Dir X/Z (0° = +X)  Amplitude  Wavelength  Speed  Steepness  Phase (rad)  Detail
+# Relative Dir X/Z (0° = +X)  Amplitude  Wavelength  Speed  Steepness  Phase (rad)  Detail  Wind response
 # Two Gaussian frequency bands with energy distributed across directions.
 # Phase speeds use the deep-water gravity-wave dispersion relation.
 # Swell

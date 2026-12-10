@@ -1,4 +1,4 @@
-# Relative Dir X/Z (0° = +X)  Amplitude  Wavelength  Speed  Steepness  Phase (rad)  Detail
+# Relative Dir X/Z (0° = +X)  Amplitude  Wavelength  Speed  Steepness  Phase (rad)  Detail  Wind response
 # Two Gaussian frequency bands with energy distributed across directions.
 # Phase speeds use the deep-water gravity-wave dispersion relation.
 # Swell
@@ -6,9 +6,9 @@
 #   0.998629   0.052335  0.23317   72.9993  10.6759  0.78  3.2856
 #   0.992547  -0.121865  0.30545   61.1704   9.7727  0.78  5.7135
 #   1.000003   0.000001  0.33422   52.0000   9.0104  0.78  5.9832
-   0.992541   0.121868  0.30545   44.7472   8.3585  0.78  0.3311
-   0.997562  -0.069755  0.23317   38.9124   7.7945  0.78  4.0876
-   0.984805   0.173648  0.14868   34.1486   7.3018  0.78  5.2435
+   0.992541   0.121868  0.30545   44.7472   8.3585  0.78  0.3311  0.00  0.00
+   0.997562  -0.069755  0.23317   38.9124   7.7945  0.78  4.0876  0.00  0.00
+   0.984805   0.173648  0.14868   34.1486   7.3018  0.78  5.2435  0.00  0.00
 # Wind waves
    0.390730   0.920505  0.02817   21.9289   5.8513  0.90  2.4310  0.21
    0.961258   0.275637  0.04418   14.7684   4.8019  0.90  3.7440  0.27
