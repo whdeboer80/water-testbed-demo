@@ -1,0 +1,18 @@
+{
+  "simple-coast": {
+    "type": "heightmap",
+    "extent-x-m": 30,
+    "extent-z-m": 30,
+    "grid-spacing-m": 0.25,
+    "base-elevation-m": 0.75,
+    "amplitude-m": 1.5,
+    "noise-scale-m": 3.5,
+    "slope-x": -0.07,
+    "texture-repeat-m": 15,
+    "relief-height-m": 0.025,
+    "albedo": "assets/textures/terrain/coast-sand-rocks-02-albedo.png",
+    "ambient-occlusion": "assets/textures/terrain/coast-sand-rocks-02-ao.png",
+    "normal": "assets/textures/terrain/coast-sand-rocks-02-normal.png",
+    "displacement": "assets/textures/terrain/coast-sand-rocks-02-displacement.png"
+  }
+}

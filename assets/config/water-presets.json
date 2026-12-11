@@ -398,48 +398,41 @@
       "patch": "uniform",
       "grid-spacing-cm": 2,
       "patch-width-m": 30,
-      "patch-depth-m": 10,
-      "depth": 1.33322257756365,
-      "beckmann-rms-slope": 0.06,
+      "patch-depth-m": 30,
+      "depth": 1.61149644889313,
+      "beckmann-rms-slope": 0.05,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
+      "refraction-overall-strength": 1,
+      "extinction": 1.23
     },
     "swe": {
       "extent-x-m": 30,
-      "extent-z-m": 10,
-      "grid-spacing-cm": 2,
+      "extent-z-m": 30,
+      "grid-spacing-cm": 4,
       "rest-depth-m": 0.5,
-      "intensity": 0.55,
+      "intensity": 0.63,
       "shoreline-fade-depth-m": 1.11,
       "wave-source": {
         "file": "waves-shoreline.txt",
         "strip-width-m": 5
       }
     },
-    "terrain": {
-      "extent-x-m": 30,
-      "extent-z-m": 10,
-      "grid-spacing-m": 0.25,
-      "base-elevation-m": 0.75,
-      "amplitude-m": 0.75,
-      "noise-scale-m": 3.5,
-      "slope-x": -0.07
-    },
+    "terrain": "simple-coast",
     "gerstner": {
       "wave-count": 1,
-      "amplitude": 0.5,
-      "wavelength": 1,
+      "amplitude": 0.54,
+      "wavelength": 1.35,
       "speed": 2,
-      "steepness": 1,
+      "steepness": 2,
       "direction-spread": 0,
-      "direction": 0,
-      "strength-influence": 67
+      "direction": 180.22,
+      "strength-influence": 68
     },
     "fft": {
       "windSpeed": 4,
-      "windInfluence": 44,
+      "windInfluence": 100,
       "shortWaveDamping": 0,
       "chop": 1.55,
       "mipBias": -1.5,
@@ -448,7 +441,7 @@
       "tileBreakupExtentScale": 4,
       "cellBlendWidth": 28,
       "cellOffsetAmount": 0,
-      "rmsHeight": 0.076
+      "rmsHeight": 0.074
     },
     "noise": {
       "noise-magnitude": 0.4,
