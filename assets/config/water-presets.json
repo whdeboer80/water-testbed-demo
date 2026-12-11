@@ -3,7 +3,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 2,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 2,
       "beckmann-rms-slope": 0.09,
       "refraction-distance": 0.17,
@@ -69,7 +69,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 2,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 100,
       "beckmann-rms-slope": 0.1,
       "refraction-distance": 0.17,
@@ -108,6 +108,7 @@
       "cellOffsetAmount": 100
     },
     "gerstner": {
+      "file": "waves-deep.txt",
       "wave-count": 2,
       "amplitude": 0.26,
       "wavelength": 1,
@@ -134,7 +135,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 2,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 100,
       "beckmann-rms-slope": 0.09,
       "refraction-distance": 0.17,
@@ -200,7 +201,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 2,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 100,
       "beckmann-rms-slope": 0.12,
       "refraction-distance": 0.17,
@@ -265,7 +266,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 2,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 46.18,
       "beckmann-rms-slope": 0.12,
       "refraction-distance": 0.17,
@@ -333,27 +334,32 @@
       "patch-width-m": 30,
       "patch-depth-m": 10,
       "depth": 1.86,
-      "beckmann-rms-slope": 0.12
+      "beckmann-rms-slope": 0.12,
+      "refraction-distance": 0.17,
+      "refraction-fade-width": 3.74,
+      "refraction-average-radius": 11.8,
+      "refraction-overall-strength": 1
     },
     "gerstner": {
-      "file": "waves-deep.txt",
+      "file": "waves-shoreline.txt",
       "wave-count": 1,
-      "amplitude": 5.00,
-      "wavelength": 0.77,
-      "speed": 0.31,
+      "amplitude": 3.07,
+      "wavelength": 1,
+      "speed": 1,
       "steepness": 2,
-      "direction": 180,
-      "direction-spread": 0
+      "direction": 0,
+      "direction-spread": 0,
+      "strength-influence": 67
     },
     "fft": {
       "simulation-extent": 10,
-      "windSpeed": 4.0,
+      "windSpeed": 4,
       "windInfluence": 100,
       "rmsHeight": 0.105,
-      "shortWaveDamping": 0.0,
+      "shortWaveDamping": 0,
       "chop": 0.99,
       "mipBias": -1.5,
-      "speed": 1.0,
+      "speed": 1,
       "seed": 42,
       "tileBreakupHeightCm": 0,
       "tileBreakupExtentScale": 4,
@@ -362,19 +368,30 @@
     },
     "noise": {
       "file": "noise-layers-choppy.json",
-      "noise-magnitude": 0.0,
+      "noise-magnitude": 0,
       "noise-scale": 6.2,
       "noise-speed": 2.8,
-      "noise-magnitude-2": 0.0,
+      "noise-magnitude-2": 0,
       "noise-scale-2": 4.6,
-      "noise-speed-2": 1.0
+      "noise-speed-2": 1
     },
     "micro-detail": {
       "strength": 0.43,
       "scale": 1.2,
-      "speed": 0.0
+      "speed": 0
     },
-    "foam": "breaking"
+    "foam": "breaking",
+    "foam-settings": {
+      "threshold": 0.12,
+      "spawn": 18.6,
+      "decay": 1,
+      "tile-size": 12,
+      "bubble-erosion": 0.2,
+      "crest-tile-size": 8,
+      "crest-strength": 0.75,
+      "crest-lead": 0.12,
+      "normal-strength": 0.75
+    }
   },
   "Waves SWE": {
     "water": {
@@ -382,8 +399,8 @@
       "grid-spacing-cm": 2,
       "patch-width-m": 30,
       "patch-depth-m": 10,
-      "depth": 10,
-      "beckmann-rms-slope": 0.1,
+      "depth": 1.33322257756365,
+      "beckmann-rms-slope": 0.06,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
@@ -392,18 +409,33 @@
     "swe": {
       "extent-x-m": 30,
       "extent-z-m": 10,
-      "grid-spacing-cm": 5,
+      "grid-spacing-cm": 2,
       "rest-depth-m": 0.5,
-      "intensity": 0.7
+      "intensity": 0.55,
+      "shoreline-fade-depth-m": 1.11,
+      "wave-source": {
+        "file": "waves-shoreline.txt",
+        "strip-width-m": 5
+      }
+    },
+    "terrain": {
+      "extent-x-m": 30,
+      "extent-z-m": 10,
+      "grid-spacing-m": 0.25,
+      "base-elevation-m": 0.75,
+      "amplitude-m": 0.75,
+      "noise-scale-m": 3.5,
+      "slope-x": -0.07
     },
     "gerstner": {
-      "wave-count": 15,
-      "amplitude": 0,
+      "wave-count": 1,
+      "amplitude": 0.5,
       "wavelength": 1,
-      "speed": 1,
+      "speed": 2,
       "steepness": 1,
       "direction-spread": 0,
-      "direction": 180
+      "direction": 0,
+      "strength-influence": 67
     },
     "fft": {
       "windSpeed": 4,
@@ -416,20 +448,32 @@
       "tileBreakupExtentScale": 4,
       "cellBlendWidth": 28,
       "cellOffsetAmount": 0,
-      "rmsHeight": 0.027
+      "rmsHeight": 0.076
     },
     "noise": {
-      "noise-magnitude": 0,
-      "noise-scale": 1,
-      "noise-speed": 1,
+      "noise-magnitude": 0.4,
+      "noise-scale": 0.4,
+      "noise-speed": 0,
       "noise-magnitude-2": 0,
-      "noise-scale-2": 1,
-      "noise-speed-2": 1
+      "noise-scale-2": 0.6,
+      "noise-speed-2": 0
     },
     "micro-detail": {
-      "strength": 0,
+      "strength": 0.67,
       "scale": 1,
       "speed": 0
+    },
+    "foam": "heavy",
+    "foam-settings": {
+      "threshold": 0.9,
+      "spawn": 18.6,
+      "decay": 1,
+      "tile-size": 12,
+      "bubble-erosion": 0.2,
+      "crest-tile-size": 8,
+      "crest-strength": 0.75,
+      "crest-lead": 0.12,
+      "normal-strength": 0.75
     }
   },
   "Choppy Shallow": {
@@ -442,7 +486,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 3.66,
       "beckmann-rms-slope": 0.09
     },
@@ -482,7 +526,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 1.86,
       "beckmann-rms-slope": 0.12
     },
@@ -522,7 +566,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "absorption": [0.48, 0.14, 0.10],
       "backscattering": [0.006, 0.010, 0.012],
       "depth": 100.00,
@@ -564,7 +608,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "absorption": [0.48, 0.14, 0.10],
       "backscattering": [0.006, 0.010, 0.012],
       "depth": 100.00,
@@ -606,7 +650,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "absorption": [0.48, 0.14, 0.10],
       "backscattering": [0.006, 0.010, 0.012],
       "depth": 100.00,
@@ -648,7 +692,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 0.76,
       "beckmann-rms-slope": 0.07
     },
@@ -688,7 +732,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000
+      "patch-extent-m": 2000
     },
     "micro-detail": {
       "strength": 0.75,
@@ -709,7 +753,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000
+      "patch-extent-m": 2000
     },
     "micro-detail": {
       "strength": 0.75,
@@ -730,7 +774,7 @@
     "water": {
       "patch": "clipmap",
       "grid-spacing-cm": 0.5,
-      "patch-extent-m": 8000,
+      "patch-extent-m": 2000,
       "depth": 1.45
     },
     "micro-detail": {

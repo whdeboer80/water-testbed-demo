@@ -1,0 +1,4 @@
+# Relative Dir X/Z (0° = +X)  Amplitude  Wavelength  Speed  Steepness  Phase (rad)  Detail  Wind response
+# A 1 m crest-to-trough wave travelling toward -X at zero heading.
+# A 10 s period in 1.86 m reference depth gives a 42.1825 m wavelength by finite-depth dispersion.
+  -1.000000   0.000000   0.50000   42.1825   4.21825   0.90   0.0000   0.00   0.00
