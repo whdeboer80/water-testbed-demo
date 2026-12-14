@@ -4,15 +4,26 @@
     "extent-x-m": 30,
     "extent-z-m": 30,
     "grid-spacing-m": 0.25,
-    "base-elevation-m": 0.75,
-    "amplitude-m": 1.5,
+    "base-elevation-m": 0.9,
+    "amplitude-m": 0.1,
     "noise-scale-m": 3.5,
-    "slope-x": -0.07,
-    "texture-repeat-m": 15,
+    "slope-x": -0.08,
+    "texture-repeat-m": 10,
     "relief-height-m": 0.025,
     "albedo": "assets/textures/terrain/coast-sand-rocks-02-albedo.png",
     "ambient-occlusion": "assets/textures/terrain/coast-sand-rocks-02-ao.png",
     "normal": "assets/textures/terrain/coast-sand-rocks-02-normal.png",
     "displacement": "assets/textures/terrain/coast-sand-rocks-02-displacement.png"
+  },
+  "beach": {
+    "type": "heightmap",
+    "extent-x-m": 30,
+    "extent-z-m": 30,
+    "grid-spacing-m": 0.05,
+    "heightmap-file": "assets/Beach30m/H.f32",
+    "albedo": "assets/Beach30m/Albedo.png",
+    "ambient-occlusion": "assets/Beach30m/AO.png",
+    "normal": "assets/Beach30m/Normal_GL.png",
+    "roughness": "assets/Beach30m/Roughness.png"
   }
 }
