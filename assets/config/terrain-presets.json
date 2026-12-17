@@ -25,5 +25,16 @@
     "ambient-occlusion": "assets/Beach30m/AO.png",
     "normal": "assets/Beach30m/Normal_GL.png",
     "roughness": "assets/Beach30m/Roughness.png"
+  },
+  "rocky-beach": {
+    "type": "heightmap",
+    "extent-x-m": 30,
+    "extent-z-m": 30,
+    "grid-spacing-m": 0.05,
+    "heightmap-file": "assets/RockyBeach30m/H.f32",
+    "albedo": "assets/Beach30m/Albedo.png",
+    "ambient-occlusion": "assets/Beach30m/AO.png",
+    "normal": "assets/Beach30m/Normal_GL.png",
+    "roughness": "assets/Beach30m/Roughness.png"
   }
 }

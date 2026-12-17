@@ -4,12 +4,15 @@
       "patch": "clipmap",
       "grid-spacing-cm": 2,
       "patch-extent-m": 2000,
-      "depth": 2,
+      "depth": 1.04255991334567,
       "beckmann-rms-slope": 0.09,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
+      "refraction-overall-strength": 1,
+      "extinction": 1,
+      "sky-scattering-factor": 0.841,
+      "optical-water-type": "Turbid coastal"
     },
     "noise": {
       "file": "noise-layers-choppy.json",
@@ -54,7 +57,7 @@
     },
     "foam": "moderate",
     "foam-settings": {
-      "threshold": 0.23,
+      "threshold": 0.4,
       "spawn": 20,
       "decay": 2.5,
       "tile-size": 8,
@@ -62,7 +65,10 @@
       "crest-tile-size": 8,
       "crest-strength": 0.75,
       "crest-lead": 0.12,
-      "normal-strength": 0.75
+      "normal-strength": 0.75,
+      "aeration-threshold": 0.91,
+      "aeration-spawn": 18.6,
+      "aeration-decay": 1
     }
   },
   "Calm Deep FFT": {
@@ -70,12 +76,15 @@
       "patch": "clipmap",
       "grid-spacing-cm": 2,
       "patch-extent-m": 2000,
-      "depth": 100,
+      "depth": 2.42812655142844,
       "beckmann-rms-slope": 0.1,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
+      "refraction-overall-strength": 1,
+      "extinction": 1,
+      "sky-scattering-factor": 0.9,
+      "optical-water-type": "Clear tropical"
     },
     "noise": {
       "file": "noise-layers-choppy.json",
@@ -120,15 +129,18 @@
     },
     "foam": "moderate",
     "foam-settings": {
-      "threshold": 0.25,
-      "spawn": 20,
+      "threshold": 0.7,
+      "spawn": 0,
       "decay": 2.5,
       "tile-size": 8,
       "bubble-erosion": 0.2,
       "crest-tile-size": 8,
       "crest-strength": 0.75,
       "crest-lead": 0.12,
-      "normal-strength": 0.75
+      "normal-strength": 0.75,
+      "aeration-threshold": 0.76,
+      "aeration-spawn": 0,
+      "aeration-decay": 1
     }
   },
   "Calm Deep FFT 2": {
@@ -136,12 +148,15 @@
       "patch": "clipmap",
       "grid-spacing-cm": 2,
       "patch-extent-m": 2000,
-      "depth": 100,
+      "depth": 4.34625626212935,
       "beckmann-rms-slope": 0.09,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
+      "refraction-overall-strength": 1,
+      "extinction": 1,
+      "sky-scattering-factor": 0.278,
+      "optical-water-type": "Clear tropical"
     },
     "noise": {
       "file": "noise-layers-choppy.json",
@@ -187,14 +202,17 @@
     "foam": "moderate",
     "foam-settings": {
       "threshold": 0.22,
-      "spawn": 20,
+      "spawn": 0,
       "decay": 2.5,
       "tile-size": 8,
       "bubble-erosion": 0.2,
       "crest-tile-size": 8,
       "crest-strength": 0.75,
       "crest-lead": 0.12,
-      "normal-strength": 0.75
+      "normal-strength": 0.75,
+      "aeration-threshold": 0.48,
+      "aeration-spawn": 0,
+      "aeration-decay": 1
     }
   },
   "Choppy Deep FFT": {
@@ -202,12 +220,15 @@
       "patch": "clipmap",
       "grid-spacing-cm": 2,
       "patch-extent-m": 2000,
-      "depth": 100,
+      "depth": 2.34688811662229,
       "beckmann-rms-slope": 0.12,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
+      "refraction-overall-strength": 1,
+      "extinction": 1,
+      "sky-scattering-factor": 0.837,
+      "optical-water-type": "Clear tropical"
     },
     "gerstner": {
       "file": "waves-choppy.txt",
@@ -259,7 +280,10 @@
       "crest-tile-size": 8,
       "crest-strength": 0.75,
       "crest-lead": 0.12,
-      "normal-strength": 0.75
+      "normal-strength": 0.75,
+      "aeration-threshold": 0.36,
+      "aeration-spawn": 30,
+      "aeration-decay": 3.3
     }
   },
   "Storm Deep FFT": {
@@ -267,12 +291,15 @@
       "patch": "clipmap",
       "grid-spacing-cm": 2,
       "patch-extent-m": 2000,
-      "depth": 46.18,
+      "depth": 1.5751229859638,
       "beckmann-rms-slope": 0.12,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
+      "refraction-overall-strength": 1,
+      "extinction": 1,
+      "sky-scattering-factor": 0.833,
+      "optical-water-type": "Clear tropical"
     },
     "gerstner": {
       "file": "waves-storm.txt",
@@ -316,15 +343,18 @@
     },
     "foam": "very heavy",
     "foam-settings": {
-      "threshold": 0.1,
-      "spawn": 3.9,
-      "decay": 0.65,
-      "tile-size": 19,
-      "bubble-erosion": 0.15,
-      "crest-tile-size": 20,
-      "crest-strength": 0.75,
-      "crest-lead": 0.12,
-      "normal-strength": 0.75
+      "threshold": 0.3,
+      "spawn": 30,
+      "decay": 1.05,
+      "tile-size": 12,
+      "bubble-erosion": 0.2,
+      "crest-tile-size": 8,
+      "crest-strength": 1,
+      "crest-lead": 0.18,
+      "normal-strength": 0.75,
+      "aeration-threshold": 0.59,
+      "aeration-spawn": 30,
+      "aeration-decay": 1.95
     }
   },
   "Wave Break FFT": {
@@ -338,7 +368,10 @@
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
-      "refraction-overall-strength": 1
+      "refraction-overall-strength": 1,
+      "extinction": 1,
+      "sky-scattering-factor": 0.928,
+      "optical-water-type": ""
     },
     "gerstner": {
       "file": "waves-shoreline-fft.txt",
@@ -388,9 +421,12 @@
       "tile-size": 12,
       "bubble-erosion": 0.2,
       "crest-tile-size": 8,
-      "crest-strength": 0.75,
+      "crest-strength": 1,
       "crest-lead": 0.12,
-      "normal-strength": 0.75
+      "normal-strength": 0.75,
+      "aeration-threshold": 0.46,
+      "aeration-spawn": 30,
+      "aeration-decay": 1.25
     }
   },
   "Waves SWE": {
@@ -399,13 +435,15 @@
       "grid-spacing-cm": 2,
       "patch-width-m": 30,
       "patch-depth-m": 30,
-      "depth": 1.61149644889313,
+      "depth": 0,
       "beckmann-rms-slope": 0.07,
       "refraction-distance": 0.17,
       "refraction-fade-width": 3.74,
       "refraction-average-radius": 11.8,
       "refraction-overall-strength": 1,
-      "extinction": 1.23
+      "extinction": 0.85,
+      "sky-scattering-factor": 1,
+      "optical-water-type": "Clear tropical"
     },
     "swe": {
       "extent-x-m": 30,
@@ -413,24 +451,27 @@
       "grid-spacing-cm": 5,
       "default-rest-depth-m": 1.0,
       "particle-density-per-cell": 1,
-      "intensity": 0.35,
+      "intensity": 0.33,
       "shoreline-fade-depth-m": 0.81,
       "wave-source": {
         "file": "waves-shoreline.txt",
         "wave-count": 1
       },
-      "minimum-rise": 5.5,
+      "minimum-rise": 4.3,
       "volume": 4.1,
-      "upward-launch-speed": 0.5,
-      "horizontal-launch-speed": 1.05,
+      "upward-launch-speed": 0.4,
+      "horizontal-launch-speed": 1.2,
       "size": 15,
       "slope-factor": 0.58,
       "emission-interval": 8,
       "visual-lifetime": 0.25,
       "visual-particles-per-spawn": 2,
-      "rise-size-scale": 0.05
+      "rise-size-scale": 0.15,
+      "minimum-crest-curvature": 4,
+      "displacement-m": 0,
+      "min-wave-height-m": 0.3
     },
-    "terrain": "beach",
+    "terrain": "rocky-beach",
     "gerstner": {
       "wave-count": 1,
       "amplitude": 1.14,
@@ -452,7 +493,7 @@
       "tileBreakupExtentScale": 4,
       "cellBlendWidth": 28,
       "cellOffsetAmount": 0,
-      "rmsHeight": 0.071
+      "rmsHeight": 0.056
     },
     "noise": {
       "noise-magnitude": 0,
@@ -469,15 +510,18 @@
     },
     "foam": "heavy",
     "foam-settings": {
-      "threshold": 0.31,
+      "threshold": 0.28,
       "spawn": 30,
       "decay": 0.1,
-      "tile-size": 12,
+      "tile-size": 9,
       "bubble-erosion": 0.2,
-      "crest-tile-size": 8,
-      "crest-strength": 0.75,
+      "crest-tile-size": 18,
+      "crest-strength": 1,
       "crest-lead": 0.12,
-      "normal-strength": 0.75
+      "normal-strength": 0.75,
+      "aeration-threshold": 0.33,
+      "aeration-spawn": 30,
+      "aeration-decay": 3
     }
   },
   "Choppy Shallow": {
@@ -597,7 +641,6 @@
       "grid-spacing-cm": 0.5,
       "patch-extent-m": 2000,
       "absorption": [0.48, 0.14, 0.10],
-      "backscattering": [0.006, 0.010, 0.012],
       "depth": 100.00,
       "beckmann-rms-slope": 0.07
     },
@@ -639,7 +682,6 @@
       "grid-spacing-cm": 0.5,
       "patch-extent-m": 2000,
       "absorption": [0.48, 0.14, 0.10],
-      "backscattering": [0.006, 0.010, 0.012],
       "depth": 100.00,
       "beckmann-rms-slope": 0.09
     },
@@ -681,7 +723,6 @@
       "grid-spacing-cm": 0.5,
       "patch-extent-m": 2000,
       "absorption": [0.48, 0.14, 0.10],
-      "backscattering": [0.006, 0.010, 0.012],
       "depth": 100.00,
       "beckmann-rms-slope": 0.08
     },

@@ -1,0 +1,35 @@
+{
+  "Water": {
+    "Clear tropical": {
+      "anisotropy": 0.7,
+      "absorption": [0.25, 0.05, 0.015],
+      "scattering": [0.005, 0.012, 0.020]
+    },
+    "Blue ocean": {
+      "anisotropy": 0.7,
+      "absorption": [0.35, 0.08, 0.025],
+      "scattering": [0.010, 0.020, 0.040]
+    },
+    "Green coastal": {
+      "anisotropy": 0.7,
+      "absorption": [0.40, 0.10, 0.18],
+      "scattering": [0.040, 0.100, 0.070]
+    },
+    "Turbid coastal": {
+      "anisotropy": 0.7,
+      "absorption": [0.45, 0.25, 0.35],
+      "scattering": [0.300, 0.400, 0.250]
+    },
+    "Muddy river": {
+      "anisotropy": 0.7,
+      "absorption": [0.35, 0.60, 1.10],
+      "scattering": [0.600, 0.450, 0.250]
+    }
+  },
+  "Aeration": {
+    "Dense whitewater": {
+      "anisotropy": 0.05,
+      "scattering": [50.04, 50.10, 50.07]
+    }
+  }
+}
