@@ -512,7 +512,7 @@
     "foam-settings": {
       "threshold": 0.28,
       "spawn": 30,
-      "decay": 0.1,
+      "decay": 0.05,
       "tile-size": 9,
       "bubble-erosion": 0.2,
       "crest-tile-size": 18,

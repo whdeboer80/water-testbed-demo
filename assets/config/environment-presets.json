@@ -38,7 +38,7 @@
     "skybox": "/assets/textures/skybox-kloofendal-overcast/cubemap.rgbe",
     "sun-strength": 0.12,
     "haze-density": 0.012,
-    "exposure": 1.0,
+    "exposure": 0.8,
     "bloom": { "strength": 0.75, "threshold": 1 }
   },
   "Moonrise": {
@@ -52,7 +52,7 @@
     "skybox": "/assets/textures/skybox-night-016b/cubemap.rgbe",
     "sun-strength": 0.12,
     "haze-density": 0.007,
-    "exposure": -1.5,
+    "exposure": -3.0,
     "bloom": { "strength": 0.75, "threshold": 1 }
   }
 }
