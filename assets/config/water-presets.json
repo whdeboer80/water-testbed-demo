@@ -420,7 +420,7 @@
       "decay": 1,
       "tile-size": 12,
       "bubble-erosion": 0.2,
-      "crest-tile-size": 8,
+      "crest-tile-size": 14,
       "crest-strength": 1,
       "crest-lead": 0.12,
       "normal-strength": 0.75,
